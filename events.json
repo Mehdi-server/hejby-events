@@ -2641,6 +2641,9 @@
     },
     {
       "id": "regular-skak-dokk1",
+      "previousIds": [
+        "regular-dokk1-skak"
+      ],
       "kind": "regular",
       "categories": [
         "community"
@@ -7452,6 +7455,9 @@
     },
     {
       "id": "regular-porcelaen-bavnehoj",
+      "previousIds": [
+        "regular-bavnehoj-porcelaen"
+      ],
       "title": {
         "da": "Porcelænsmaling for hele familien",
         "en": "Porcelain painting for the whole family"
@@ -7658,6 +7664,9 @@
     },
     {
       "id": "regular-makermonday-gellerup",
+      "previousIds": [
+        "regular-gellerup-makermonday"
+      ],
       "title": {
         "da": "MakerMonday",
         "en": "MakerMonday"
@@ -8160,6 +8169,9 @@
     },
     {
       "id": "regular-kreabordet-hojbjerg",
+      "previousIds": [
+        "regular-hojbjerg-kreabord-rummet"
+      ],
       "title": {
         "da": "Ved kreabordet: Byg en rumraket",
         "en": "At the craft table: Build a space rocket"
@@ -8786,6 +8798,9 @@
     },
     {
       "id": "regular-strikkecafe-skodstrup",
+      "previousIds": [
+        "regular-skodstrup-strikkecafe"
+      ],
       "title": {
         "da": "Strikkecafé",
         "en": "Knitting café"
@@ -9147,6 +9162,9 @@
     },
     {
       "id": "regular-litteratursnak-tranbjerg",
+      "previousIds": [
+        "regular-tranbjerg-litteratursnakken"
+      ],
       "title": {
         "da": "Litteratursnakken",
         "en": "Book talk"
@@ -25026,5 +25044,5 @@
       }
     }
   ],
-  "publishedAt": "2026-12-16T00:32:19.091Z"
+  "publishedAt": "2026-12-16T07:56:58.507Z"
 }
