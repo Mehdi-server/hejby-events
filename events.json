@@ -24040,7 +24040,78 @@
         "translatedOn": "2026-12-17",
         "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
       }
+    },
+    {
+      "id": "regular-litx-reading-club-2027-01",
+      "title": {
+        "da": "LitX Reading Club: januar",
+        "en": "LitX Reading Club: January"
+      },
+      "description": {
+        "da": "Uformel læseklub på Kulturbodega Bellis. I januar tales om \"Om udregning af rumfang I\" af Solvej Balle. Kom gerne alene, også selvom du ikke har læst hele bogen. Kaffe, te eller en øl er med i prisen. Foregår på dansk.",
+        "en": "An informal book club at Kulturbodega Bellis. January's book is the first volume of Solvej Balle's \"On the Calculation of Volume\". Come alone if you like, even if you have not finished the book. Coffee, tea or a beer is included. Held in Danish."
+      },
+      "kind": "regular",
+      "categories": [
+        "culture",
+        "community"
+      ],
+      "sourceSchedule": {
+        "type": "one-off",
+        "start": "2027-01-13T19:00:00+01:00",
+        "end": "2027-01-13T20:30:00+01:00"
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-13T19:00:00+01:00",
+          "end": "2027-01-13T20:30:00+01:00",
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "Kulturbodega Bellis",
+          "en": "Kulturbodega Bellis"
+        },
+        "address": "Kulturbodega Bellis, Graven 21, 8000 Aarhus",
+        "coordinates": {
+          "latitude": 56.15842470566333,
+          "longitude": 10.210387713721337
+        },
+        "addressSource": {
+          "url": "https://github.com/Mehdi-server/hejby-review/issues/21",
+          "retrievedAt": "2026-12-17",
+          "note": "Owner review"
+        },
+        "coordinateSource": {
+          "provider": "Owner review",
+          "reference": "https://github.com/Mehdi-server/hejby-review/issues/21",
+          "query": "Kulturbodega Bellis, Graven 21, 8000 Aarhus",
+          "retrievedAt": "2026-12-17",
+          "precision": "address"
+        }
+      },
+      "organizer": "LiteratureXchange",
+      "price": {
+        "amount": 35,
+        "currency": "DKK"
+      },
+      "audience": null,
+      "wheelchairAccessible": null,
+      "source": {
+        "publisher": "LiteratureXchange",
+        "title": "LitX Reading Club: Januar",
+        "url": "https://www.litx.dk/index.php/program/1731-litx-reading-club-januar",
+        "accessedOn": "2026-12-16"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2026-12-16",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
     }
   ],
-  "publishedAt": "2026-12-17T00:15:50.952Z"
+  "publishedAt": "2026-12-17T09:01:05.834Z"
 }
