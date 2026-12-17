@@ -24111,7 +24111,72 @@
         "translatedOn": "2026-12-16",
         "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
       }
+    },
+    {
+      "id": "regular-fu-vinter-taenkepause-filosofi-2027",
+      "title": {
+        "da": "Vinterfolkeuniversitet: Tag en tænkepause med filosofien",
+        "en": "Winter Folk University: Take a thinking break with philosophy"
+      },
+      "description": {
+        "da": "Forelæsning om hvad tænkning er, fra Platon og Aristoteles til hverdagens jagt på ro til at tænke. Ved Kasper Lysemose, ph.d. i filosofi.",
+        "en": "Lecture on what thinking is, from Plato and Aristotle to the everyday struggle to find time to think. By Kasper Lysemose, PhD in philosophy."
+      },
+      "kind": "regular",
+      "categories": [
+        "culture"
+      ],
+      "sourceSchedule": {
+        "type": "one-off",
+        "start": "2027-01-08T12:30:00+01:00",
+        "end": "2027-01-08T14:15:00+01:00"
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-08T12:30:00+01:00",
+          "end": "2027-01-08T14:15:00+01:00",
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "Vor Frue Kirkes sognegård",
+          "en": "Vor Frue Kirke parish hall"
+        },
+        "address": "Vestergade 21, 8000 Aarhus C",
+        "coordinates": {
+          "latitude": 56.15745101045868,
+          "longitude": 10.204227733261948
+        },
+        "coordinateSource": {
+          "provider": "Owner review",
+          "reference": "https://github.com/Mehdi-server/hejby-review/issues/20",
+          "query": "Vestergade 21, 8000 Aarhus C",
+          "retrievedAt": "2026-12-17",
+          "precision": "address"
+        }
+      },
+      "organizer": "Folkeuniversitetet Aarhus",
+      "price": {
+        "amount": 195,
+        "currency": "DKK"
+      },
+      "audience": null,
+      "wheelchairAccessible": null,
+      "source": {
+        "publisher": "Folkeuniversitetet Aarhus",
+        "title": "Vinterfolkeuniversitet: Tag en tænkepause – med filosofien",
+        "url": "https://fuau.dk/aarhus/program/religion-og-filosofi/vinterfolkeuniversitet-tag-en-taenkepause-med-filosofien-2711-154",
+        "accessedOn": "2026-12-16"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2026-12-16",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
     }
   ],
-  "publishedAt": "2026-12-17T09:01:05.834Z"
+  "publishedAt": "2026-12-17T09:16:06.323Z"
 }
