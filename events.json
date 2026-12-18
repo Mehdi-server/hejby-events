@@ -22141,7 +22141,17 @@
           "en": "Byparken Hjortshøj (town park)"
         },
         "address": "Virupvej 17, 8530 Hjortshøj",
-        "coordinates": null
+        "coordinates": {
+          "latitude": 56.249832785252046,
+          "longitude": 10.268343300001682
+        },
+        "coordinateSource": {
+          "provider": "Owner review",
+          "reference": "https://github.com/Mehdi-server/hejby-review/issues/22",
+          "query": "Virupvej 17, 8530 Hjortshøj",
+          "retrievedAt": "2026-12-18",
+          "precision": "address"
+        }
       },
       "organizer": "Fællesrådet Hjortshøj Landsbyforum",
       "price": null,
@@ -22888,5 +22898,5 @@
       }
     }
   ],
-  "publishedAt": "2026-12-18T00:21:48.763Z"
+  "publishedAt": "2026-12-18T09:15:08.930Z"
 }
