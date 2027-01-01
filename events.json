@@ -6,10 +6,10 @@
   "timezone": "Europe/Copenhagen",
   "purpose": "Simulated showcase week for the HejBy beta built from real, cited Aarhus listings. Source facts (sourceSchedule, source) are kept separate from demo scheduling (showcaseOccurrences).",
   "showcase": {
-    "startDate": "2026-12-31",
+    "startDate": "2027-01-01",
     "days": 30,
-    "defaultDate": "2026-12-31",
-    "datePolicy": "Owner rule since 2026-12-11: the app's today is the phone's real date and it shows the 30 days from there. startDate/defaultDate name the period the last /update-event run prepared (2026-12-31 – 2027-01-29). Regular events and special events in season (Christmas) carry their real dates (isDateShifted: false); sold-out or waiting-list dates stay, marked with ticketStatus. Out-of-season special events (Festuge, Jazz Festival, Sankt Hans) keep their published dates in sourceSchedule and get demo dates on the same weekday and time in the first week of the run (Sankt Hans on the Wednesday) with isDateShifted: true and a displayNote naming the real date; the app moves those to the same weekday in the first week it shows. Events whose real dates have passed are removed at the next run; occurrences after the period stay in the data."
+    "defaultDate": "2027-01-01",
+    "datePolicy": "Owner rule since 2026-12-11: the app's today is the phone's real date and it shows the 30 days from there. startDate/defaultDate name the period the last /update-event run prepared (2027-01-01 – 2027-01-30). Regular events, and special events while their layer is in season, carry their real dates (isDateShifted: false); sold-out or waiting-list dates stay, marked with ticketStatus. Out-of-season special events (since 2027-01-01 all four layers: Festuge, Jazz Festival, Sankt Hans and Christmas, whose period ended on 2026-12-31) keep their published dates in sourceSchedule and get demo dates on the same weekday and time in the first week of the run (Sankt Hans on the Wednesday) with isDateShifted: true and a displayNote naming the real date; the app moves each layer's demo dates so that its first demo date is the phone's today. Events whose real dates have passed are removed at the next run; occurrences after the period stay in the data."
   },
   "translationPolicy": "title, description, location.name and displayNote are { da, en }. translation.machineTranslated names the language that was machine-translated on translation.translatedOn; null means both languages come from the source.",
   "events": [
@@ -84,7 +84,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Tranbjerg",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8310-tranbjerg/folkehuset-tranbjerg/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "en",
@@ -167,7 +167,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Møllestien",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8000-aarhus-c/folkehuset-moellestien/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "en",
@@ -199,8 +199,8 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T16:30:00+01:00",
-          "end": "2026-12-31T18:30:00+01:00",
+          "start": "2027-01-07T16:30:00+01:00",
+          "end": "2027-01-07T18:30:00+01:00",
           "isDateShifted": true,
           "displayNote": {
             "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
@@ -233,7 +233,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Aarhus Festuge Sprint",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/aarhus-festuge-sprint",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -265,8 +265,8 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T20:30:00+01:00",
-          "end": "2026-12-31T21:30:00+01:00",
+          "start": "2027-01-07T20:30:00+01:00",
+          "end": "2027-01-07T21:30:00+01:00",
           "isDateShifted": true,
           "displayNote": {
             "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
@@ -302,7 +302,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "AySay",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/aysay",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -345,15 +345,6 @@
         "timezone": "Europe/Copenhagen"
       },
       "showcaseOccurrences": [
-        {
-          "start": "2026-12-31T20:30:00+01:00",
-          "end": "2026-12-31T22:30:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
         {
           "start": "2027-01-01T20:30:00+01:00",
           "end": "2027-01-01T22:30:00+01:00",
@@ -398,6 +389,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T20:30:00+01:00",
+          "end": "2027-01-07T22:30:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -428,7 +428,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Lysvandring",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/lysvandring/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -461,15 +461,6 @@
         "note": "Open activity is listed 08:00–15:30 on weekdays; inauguration 4 September at 15:30."
       },
       "showcaseOccurrences": [
-        {
-          "start": "2026-12-31T08:00:00+01:00",
-          "end": "2026-12-31T15:30:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
         {
           "start": "2027-01-01T08:00:00+01:00",
           "end": "2027-01-01T15:30:00+01:00",
@@ -505,6 +496,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T08:00:00+01:00",
+          "end": "2027-01-07T15:30:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -535,7 +535,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Fællesskabsbænken",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/faellesskabsbaenken/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -623,7 +623,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Festlig Formiddag",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/festlig-formiddag",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -729,7 +729,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Food Festival på Tangkrogen",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/50000-m2-fyldt-med-gratis-smagsoplevelser-food-festival/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/food-festival-1/"
       }
     },
@@ -774,15 +774,6 @@
         "timezone": "Europe/Copenhagen"
       },
       "showcaseOccurrences": [
-        {
-          "start": "2026-12-31T10:00:00+01:00",
-          "end": "2026-12-31T17:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
         {
           "start": "2027-01-01T10:00:00+01:00",
           "end": "2027-01-01T17:00:00+01:00",
@@ -836,6 +827,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T10:00:00+01:00",
+          "end": "2027-01-07T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -870,7 +870,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Den Gamle By og Festugen",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/den-gamle-by-og-festugen/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/den-gamle-by-aarhus-festival/"
       }
     },
@@ -938,7 +938,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Drag Queen Parade",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/drag-queen-parade/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/drag-queen-parade/"
       }
     },
@@ -976,24 +976,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T11:00:00+01:00",
-          "end": "2026-12-31T12:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
-          "start": "2026-12-31T16:00:00+01:00",
-          "end": "2026-12-31T17:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T16:00:00+01:00",
           "end": "2027-01-01T17:00:00+01:00",
           "isDateShifted": true,
@@ -1018,6 +1000,24 @@
           "displayNote": {
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T11:00:00+01:00",
+          "end": "2027-01-07T12:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T16:00:00+01:00",
+          "end": "2027-01-07T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -1046,7 +1046,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Gadeteater: Cirkus Grand Danois",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/gadeteater-cirkus-grand-danois/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/circus-grand-danois/"
       }
     },
@@ -1113,7 +1113,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Community Run med Emma Martiny",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/community-run-med-emma-martiny/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/community-run-with-emma-martiny/"
       }
     },
@@ -1157,15 +1157,6 @@
         "timezone": "Europe/Copenhagen"
       },
       "showcaseOccurrences": [
-        {
-          "start": "2026-12-31T12:30:00+01:00",
-          "end": "2026-12-31T13:40:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
         {
           "start": "2027-01-01T12:00:00+01:00",
           "end": "2027-01-01T13:10:00+01:00",
@@ -1219,6 +1210,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T12:30:00+01:00",
+          "end": "2027-01-07T13:40:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -1253,7 +1253,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Guidet havnerundfart",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/guidet-havnerundfart/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/aarhus-harbor-cruise/"
       }
     },
@@ -1294,15 +1294,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T14:30:00+01:00",
-          "end": "2026-12-31T15:30:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T14:30:00+01:00",
           "end": "2027-01-01T15:30:00+01:00",
           "isDateShifted": true,
@@ -1336,6 +1327,15 @@
           "displayNote": {
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T14:30:00+01:00",
+          "end": "2027-01-07T15:30:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -1371,7 +1371,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Havyoga",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/havyoga/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/sea-yoga-wavy-yoga/"
       }
     },
@@ -1439,7 +1439,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Hele Aarhus Danser",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/hele-aarhus-danser/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/aarhus-dancing-together/"
       }
     },
@@ -1509,7 +1509,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Klassisk på græs – Den Danske Guitarkvartet",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/klassisk-paa-graes-den-danske-guitarkvartet/",
-        "accessedOn": "2026-12-31",
+        "accessedOn": "2027-01-01",
         "urlEn": "https://www.aarhusfestuge.dk/en/2026/events/classical-on-grass-the-danish-guitar-quartet/"
       }
     },
@@ -1614,7 +1614,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Møllestien",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8000-aarhus-c/folkehuset-moellestien/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -1694,7 +1694,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Møllestien",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8000-aarhus-c/folkehuset-moellestien/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -1778,7 +1778,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Møllestien",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8000-aarhus-c/folkehuset-moellestien/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -1857,7 +1857,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Møllestien",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8000-aarhus-c/folkehuset-moellestien/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -1957,7 +1957,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Tranbjerg",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8310-tranbjerg/folkehuset-tranbjerg/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2037,7 +2037,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Tranbjerg",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8310-tranbjerg/folkehuset-tranbjerg/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2117,7 +2117,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Tranbjerg",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8310-tranbjerg/folkehuset-tranbjerg/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2192,7 +2192,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Brabrand",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8220-brabrand/folkehuset-brabrand/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2267,7 +2267,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Brabrand",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8220-brabrand/folkehuset-brabrand/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2343,7 +2343,7 @@
         "publisher": "Aarhus Kommune, Folkehusene",
         "title": "Faste aktiviteter — Folkehuset Brabrand",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8220-brabrand/folkehuset-brabrand/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2420,7 +2420,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Repair Cafe",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-01-12",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2517,7 +2517,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Fars legestue",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2615,7 +2615,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Skak på Altanen",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-08",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       }
     },
     {
@@ -2680,7 +2680,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "40 år med Festugen i Møllestien",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/40-aar-med-festugen-i-moellestien",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -2735,15 +2735,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T09:30:00+01:00",
-          "end": "2026-12-31T11:30:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T09:30:00+01:00",
           "end": "2027-01-01T11:30:00+01:00",
           "isDateShifted": true,
@@ -2777,6 +2768,15 @@
           "displayNote": {
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T09:30:00+01:00",
+          "end": "2027-01-07T11:30:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -2813,7 +2813,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Åben workshop: Natur og nysgerrighed",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/aaben-workshop-natur-og-nysgerrighed",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -2873,15 +2873,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T11:00:00+01:00",
-          "end": "2026-12-31T12:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-05T11:00:00+01:00",
           "end": "2027-01-05T12:00:00+01:00",
           "isDateShifted": true,
@@ -2897,6 +2888,15 @@
           "displayNote": {
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T11:00:00+01:00",
+          "end": "2027-01-07T12:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -2934,7 +2934,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Aarhus Festuge på Det Kgl. Bibliotek: Rundvisning om Den Kolde krig",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/aarhus-festuge-paa-det-kgl-bibliotek-rundvisning-om-den-kolde-krig",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3007,7 +3007,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "African Footprint: Vestafrikansk dans og trommer",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/african-footprint-vestafrikansk-dans-og-trommer",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3079,7 +3079,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Akroyoga - Kom og prøv",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/akroyoga-kom-og-proev",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3152,7 +3152,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Argentinsk Tango. Begynderintro og Milonga. med Tango Aarhus & Gotango",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/argentinsk-tango-begynderintro-og-milonga-med-tango-aarhus-gotango",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3259,7 +3259,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Biologi til lands, til vands og i luften",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/biologi-til-lands-til-vands-og-i-luften",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3334,7 +3334,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Børnedans med Let’s Dance",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/boernedans-med-let-s-dance",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3406,7 +3406,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Booze Brothers Jazz- & Folkteltet (tirsdag)",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/booze-brothers-jazz-folkteltet-tirsdag",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3478,7 +3478,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Calisthenics Aarhus Ø",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/calisthenics-aarhus-oe",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3550,7 +3550,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "CULCHIE - Irish trio",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/culchie-irish-trio",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3622,7 +3622,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Demensvenlig fællessang: Syng med på minderne",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/demensvenlig-faellessang-syng-med-paa-minderne",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3680,15 +3680,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T10:00:00+01:00",
-          "end": "2026-12-31T16:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T10:00:00+01:00",
           "end": "2027-01-01T16:00:00+01:00",
           "isDateShifted": true,
@@ -3723,6 +3714,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T10:00:00+01:00",
+          "end": "2027-01-07T16:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -3755,7 +3755,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Divine Accents of Other Voices: Beata Viscera",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/divine-accents-of-other-voices-beata-viscera",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3827,7 +3827,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Fællesskab, quiz og musik med Frivilligcenter Aarhus",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/faellesskab-quiz-og-musik-med-frivilligcenter-aarhus",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -3877,15 +3877,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T10:00:00+01:00",
-          "end": "2026-12-31T22:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T10:00:00+01:00",
           "end": "2027-01-01T22:00:00+01:00",
           "isDateShifted": true,
@@ -3910,6 +3901,15 @@
           "displayNote": {
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T10:00:00+01:00",
+          "end": "2027-01-07T22:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -3943,7 +3943,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Fra Andes til Aarhus",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/fra-andes-til-aarhus",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4015,7 +4015,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Gamborg Tap Take Over / ÅBEN Aarhus",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/gamborg-tap-take-over-aaben-aarhus",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4087,7 +4087,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Gør-det-selv cykelværksted i Grønnegade med Aarhus Cykelværksted",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/goer-det-selv-cykelvaerksted-i-groennegade-med-aarhus-cykelvaerksted",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4159,7 +4159,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Gratis yoga: Spirende yoga med Rayes of Yoga",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/gratis-yoga-spirende-yoga-med-rayes-of-yoga",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4231,7 +4231,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "International Quiz / ÅBEN Aarhus",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/international-quiz-aaben-aarhus",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4297,15 +4297,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T19:30:00+01:00",
-          "end": "2026-12-31T22:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T19:30:00+01:00",
           "end": "2027-01-01T22:00:00+01:00",
           "isDateShifted": true,
@@ -4349,6 +4340,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T19:30:00+01:00",
+          "end": "2027-01-07T22:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -4385,7 +4385,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Jeppe på bjerget",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/jeppe-paa-bjerget",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4435,15 +4435,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T19:30:00+01:00",
-          "end": "2026-12-31T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T19:30:00+01:00",
           "end": "2027-01-01T20:00:00+01:00",
           "isDateShifted": true,
@@ -4468,6 +4459,15 @@
           "displayNote": {
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T19:30:00+01:00",
+          "end": "2027-01-07T20:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -4501,7 +4501,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "KRAFTVÆRK",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/kraftvaerk",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4608,7 +4608,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Lav kærnemælkspandekager over bål | Food Festival",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/lav-kaernemaelkspandekager-over-baal-food-festival",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -4684,7 +4684,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Live Art for Børn 2026: HJERTET PÅ ÆRMET",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/live-art-for-boern-2026-hjertet-paa-aermet",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5072,15 +5072,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T11:15:00+01:00",
-          "end": "2026-12-31T13:15:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T11:15:00+01:00",
           "end": "2027-01-01T13:15:00+01:00",
           "isDateShifted": true,
@@ -5133,6 +5124,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T11:15:00+01:00",
+          "end": "2027-01-07T13:15:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -5169,7 +5169,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Loki's Quest - udendørs escape game",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/lokis-quest-udendoers-escape-game",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5239,15 +5239,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T18:00:00+01:00",
-          "end": "2027-01-01T00:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T18:00:00+01:00",
           "end": "2027-01-02T00:00:00+01:00",
           "isDateShifted": true,
@@ -5291,6 +5282,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T18:00:00+01:00",
+          "end": "2027-01-08T00:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -5323,7 +5323,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Lyskunst: Facing the Arctic",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/lyskunst-facing-the-arctic",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5393,15 +5393,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T13:00:00+01:00",
-          "end": "2026-12-31T23:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T13:00:00+01:00",
           "end": "2027-01-01T23:00:00+01:00",
           "isDateShifted": true,
@@ -5445,6 +5436,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T13:00:00+01:00",
+          "end": "2027-01-07T23:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -5477,7 +5477,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Lyskunst: Twist & Shine",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/lyskunst-twist-shine",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5552,7 +5552,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Magisk Trylleshow i skoven - for de 3-8-årige",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/magisk-trylleshow-i-skoven-for-de-3-8-aarige",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5649,7 +5649,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Modelfestival i Modelparken",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/modelfestival-i-modelparken",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5703,15 +5703,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T09:15:00+01:00",
-          "end": "2026-12-31T09:45:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T09:15:00+01:00",
           "end": "2027-01-01T09:45:00+01:00",
           "isDateShifted": true,
@@ -5746,6 +5737,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T09:15:00+01:00",
+          "end": "2027-01-07T09:45:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -5778,7 +5778,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Morgensang i Domkirken",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/morgensang-i-domkirken",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5851,7 +5851,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Mundo x ÅBEN Langbordsmiddag / ÅBEN Aarhus",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/mundo-x-aaben-langbordsmiddag-aaben-aarhus",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5926,7 +5926,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Naturfest",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/naturfest",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -5959,8 +5959,8 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T18:00:00+01:00",
-          "end": "2026-12-31T20:00:00+01:00",
+          "start": "2027-01-07T18:00:00+01:00",
+          "end": "2027-01-07T20:00:00+01:00",
           "isDateShifted": true,
           "displayNote": {
             "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
@@ -5998,7 +5998,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Njord Gin Smagning",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/njord-gin-smagning",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6088,7 +6088,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Oplev live flåning og partering af vildt på Food Festival",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/oplev-live-flaaning-og-partering-af-vildt-paa-food-festival",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6163,7 +6163,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Parade for Aarhus mindste hjul",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/parade-for-aarhus-mindste-hjul",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6238,15 +6238,6 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T07:00:00+01:00",
-          "end": "2026-12-31T22:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-01T07:00:00+01:00",
           "end": "2027-01-01T22:00:00+01:00",
           "isDateShifted": true,
@@ -6299,6 +6290,15 @@
             "da": "Demodato: flyttet fra 2. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 2 September 2026 into the week around today. This is not a real event on this date."
           }
+        },
+        {
+          "start": "2027-01-07T07:00:00+01:00",
+          "end": "2027-01-07T22:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -6331,7 +6331,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Piano Garden",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/piano-garden",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6403,7 +6403,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "RUMSNAK",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/rumsnak",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6476,7 +6476,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Sæt Dit Spor",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/saet-dit-spor",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6549,7 +6549,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Samba med Sambananas",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/samba-med-sambananas",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6632,7 +6632,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Silent Festuge Dans for Alle",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/silent-festuge-dans-for-alle",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6675,21 +6675,21 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T18:00:00+01:00",
-          "end": "2026-12-31T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
-            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
-          }
-        },
-        {
           "start": "2027-01-02T20:00:00+01:00",
           "end": "2027-01-02T23:00:00+01:00",
           "isDateShifted": true,
           "displayNote": {
             "da": "Demodato: flyttet fra 5. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
             "en": "Demo date: moved from 5 September 2026 into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T18:00:00+01:00",
+          "end": "2027-01-07T20:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: moved from 3 September 2026 into the week around today. This is not a real event on this date."
           }
         }
       ],
@@ -6723,7 +6723,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Swing & Rock’n’Roll med Kom og Dans Aarhus",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/swing-rock-n-roll-med-kom-og-dans-aarhus",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6756,8 +6756,8 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T00:00:00+01:00",
-          "end": "2026-12-31T01:00:00+01:00",
+          "start": "2027-01-07T00:00:00+01:00",
+          "end": "2027-01-07T01:00:00+01:00",
           "isDateShifted": true,
           "displayNote": {
             "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
@@ -6795,7 +6795,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Tako Lako",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/tako-lako",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6885,7 +6885,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Upcycling med Beklaedt",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/upcycling-med-beklaedt",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -6985,7 +6985,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Vær med til kaffebanko med Peter Larsen Kaffe på Food Festival",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/vaer-med-til-kaffebanko-med-peter-larsen-kaffe-paa-food-festival",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -7018,8 +7018,8 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T20:30:00+01:00",
-          "end": "2026-12-31T21:00:00+01:00",
+          "start": "2027-01-07T20:30:00+01:00",
+          "end": "2027-01-07T21:00:00+01:00",
           "isDateShifted": true,
           "displayNote": {
             "da": "Demodato: flyttet fra 3. september 2026 til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
@@ -7057,7 +7057,7 @@
         "publisher": "Aarhus Festuge official program",
         "title": "Voicebox X Stemmer Bygger Bro",
         "url": "https://www.aarhusfestuge.dk/2026/arrangementer/voicebox-x-stemmer-bygger-bro",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "layerId": "festuge-2026",
       "translation": {
@@ -7126,7 +7126,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "EVENTYR-skrinet",
         "url": "https://www.aakb.dk/bavnehoj-bibliotek/arrangementer/born/eventyr-skrinet",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7193,7 +7193,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Kreaklubben",
         "url": "https://www.aakb.dk/beder-malling-bibliotek/arrangementer/kreativitet/kreaklubben/2027-01-18",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7262,7 +7262,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "En rejse gennem Solsystemet - med RumHunden Ozzy",
         "url": "https://www.aakb.dk/beder-malling-bibliotek/arrangementer/born/en-rejse-gennem-solsystemet-med-rumhunden-ozzy-1",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7366,7 +7366,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "MakerMonday",
         "url": "https://www.aakb.dk/gellerup-bibliotek/arrangementer/kreativitet/makermonday/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7434,7 +7434,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Nabolagsmøde: Demokratisk værtskab",
         "url": "https://www.aakb.dk/gellerup-bibliotek/arrangementer/viden-og-demokrati/nabolagsmode-demokratisk-vaertskab/2027-01-27",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7502,7 +7502,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "‘Når fortiden hvisker i mulden’ - Metaldetektor som hobby",
         "url": "https://www.aakb.dk/harlev-bibliotek/arrangementer/nar-fortiden-hvisker-i-mulden-metaldetektor-som-hobby",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7570,7 +7570,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Exoplaneter",
         "url": "https://www.aakb.dk/hasle-bibliotek/arrangementer/viden-og-demokrati/exoplaneter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7639,7 +7639,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Bogcafe i Viruphuset",
         "url": "https://www.aakb.dk/hjortshoj-kombi-bibliotek/arrangementer/litteratur/bogcafe-i-viruphuset",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7684,9 +7684,13 @@
           {
             "start": "2027-01-23T10:00:00+01:00",
             "end": "2027-01-23T13:00:00+01:00"
+          },
+          {
+            "start": "2027-01-30T10:00:00+01:00",
+            "end": "2027-01-30T13:00:00+01:00"
           }
         ],
-        "note": "The library lists 4 more date(s) up to 2027-02-27."
+        "note": "The library lists 3 more date(s) up to 2027-02-27."
       },
       "showcaseOccurrences": [
         {
@@ -7707,6 +7711,11 @@
         {
           "start": "2027-01-23T10:00:00+01:00",
           "end": "2027-01-23T13:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-30T10:00:00+01:00",
+          "end": "2027-01-30T13:00:00+01:00",
           "isDateShifted": false
         }
       ],
@@ -7743,7 +7752,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Ved kreabordet: Rummet",
         "url": "https://www.aakb.dk/hojbjerg-bibliotek/arrangementer/kreativitet/ved-kreabordet-rummet",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7811,7 +7820,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Foredrag: W. G. Sebald",
         "url": "https://www.aakb.dk/hojbjerg-bibliotek/arrangementer/litteratur/foredrag-w-g-sebald",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7891,7 +7900,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Garnglad",
         "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/kreativitet/garnglad/2027-01-14",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -7971,7 +7980,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Brætspil på Lystrup Bibliotek",
         "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/spil-og-teknologi/braetspil-pa-lystrup-bibliotek/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8039,7 +8048,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Årets bøger på Folkehuset Lystrup",
         "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/litteratur/arets-boger-pa-folkethuset-lystrup-0",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8139,7 +8148,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Sprogcafé",
         "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/viden-og-demokrati/sprogcafe/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8208,7 +8217,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Forfattermøde Kim Leine",
         "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/forfattermode-kim-leine",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8236,10 +8245,6 @@
         "type": "multiple",
         "occurrences": [
           {
-            "start": "2026-12-31T15:00:00+01:00",
-            "end": "2026-12-31T17:30:00+01:00"
-          },
-          {
             "start": "2027-01-07T15:00:00+01:00",
             "end": "2027-01-07T17:30:00+01:00"
           },
@@ -8259,11 +8264,6 @@
         "note": "The library lists 21 more date(s) up to 2027-06-24."
       },
       "showcaseOccurrences": [
-        {
-          "start": "2026-12-31T15:00:00+01:00",
-          "end": "2026-12-31T17:30:00+01:00",
-          "isDateShifted": false
-        },
         {
           "start": "2027-01-07T15:00:00+01:00",
           "end": "2027-01-07T17:30:00+01:00",
@@ -8314,8 +8314,8 @@
       "source": {
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "StrikkeHækleSyKlub",
-        "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/kreativitet/strikkehaeklesyklub/2026-12-31",
-        "accessedOn": "2026-12-31"
+        "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/kreativitet/strikkehaeklesyklub/2027-01-07",
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8400,7 +8400,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Strikkecafé",
         "url": "https://www.aakb.dk/skodstrup-kombi-bibliotek/arrangementer/kreativitet/strikkecafe/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8468,7 +8468,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Bogcafe på Skødstrup Bibliotek",
         "url": "https://www.aakb.dk/skodstrup-kombi-bibliotek/arrangementer/litteratur/bogcafe-pa-skodstrup-bibliotek",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8538,7 +8538,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Åbent podcastværksted",
         "url": "https://www.aakb.dk/solbjerg-bibliotek/arrangementer/lyd-og-musik/abent-podcastvaerksted",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8607,7 +8607,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Børnebogklubben",
         "url": "https://www.aakb.dk/solbjerg-bibliotek/arrangementer/born/bornebogklubben-7",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8675,7 +8675,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Udklædningstøj - byt og del",
         "url": "https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/baeredygtighed-og-natur/udklaedningstoj-byt-og-del-1",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8747,7 +8747,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Litteratursnakken",
         "url": "https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/litteratur/litteratursnakken/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8815,7 +8815,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Foredrag med forfatter Shahin Aakjær: kan man bortføre sin egen søn?",
         "url": "https://www.aakb.dk/trige-kombi-bibliotek/arrangementer/litteratur/foredrag-med-forfatter-shahin-aakjaer-kan-man",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8884,7 +8884,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Poesi i salen #1: Bjørn Rasmussen, Ingrid Nymo og Jens Kæmpe",
         "url": "https://www.aakb.dk/viby-bibliotek/arrangementer/litteratur/poesi-i-salen-1-bjorn-rasmussen-ingrid-nymo-og-jens-kaempe",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -8954,7 +8954,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Leg, musik og bevægelse",
         "url": "https://www.aakb.dk/viby-bibliotek/arrangementer/born/leg-musik-og-bevaegelse",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9023,7 +9023,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Kreative aftener",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/kreativitet/kreative-aftener/2027-01-14",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9090,7 +9090,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Fællessang: Frihed",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/lyd-og-musik/faellessang-frihed",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9158,7 +9158,7 @@
         "publisher": "Aarhus Kommunes Biblioteker",
         "title": "Litteraturvandring: Frihed",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/litteraturvandring-frihed",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9237,7 +9237,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Tilst: Faste aktiviteter – Petanque",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8381-tilst/folkehuset-tilst/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9317,7 +9317,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Tilst: Faste aktiviteter – Spisevenner",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8381-tilst/folkehuset-tilst/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9396,7 +9396,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Tilst: Faste aktiviteter – Gåtursgruppe",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8381-tilst/folkehuset-tilst/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9475,7 +9475,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Sabro: Faste aktiviteter – Krolf",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8471-sabro/folkehuset-sabro/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9545,7 +9545,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Sabro: Faste aktiviteter – Spisegruppe Onsdag",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8471-sabro/folkehuset-sabro/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9624,7 +9624,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Skejby: Faste aktiviteter – Krolf",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8200-aarhus-n/folkehuset-skejby/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9703,7 +9703,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Skæring: Faste aktiviteter – Sommersmindekoret - sangkor med FO",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8250-egaa/folkehuset-skaering/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9782,7 +9782,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Skæring: Faste aktiviteter – Madlavning for mænd med FO",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8250-egaa/folkehuset-skaering/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9881,7 +9881,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Kolt-Hasselager: Faste aktiviteter – Krolf",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8361-hasselager/folkehuset-kolt-hasselager/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -9960,7 +9960,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Trige: Faste aktiviteter – Krolf og petanque",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8380-trige/folkehuset-trige/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10028,7 +10028,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Trige: Faste aktiviteter – Madspildspensionat",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8380-trige/folkehuset-trige/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10128,7 +10128,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Hjortshøj: Faste aktiviteter – Dart",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8530-hjortshoej/folkehuset-hjortshoej/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10211,7 +10211,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Hjortshøj: Faste aktiviteter – Søndagskaffe",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8530-hjortshoej/folkehuset-hjortshoej/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10291,7 +10291,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Holme: Faste aktiviteter – Line Dance",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8270-hoejbjerg/folkehuset-holme/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10390,7 +10390,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Holme: Faste aktiviteter – Bordtennis",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8270-hoejbjerg/folkehuset-holme/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10469,7 +10469,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Lystrup: Faste aktiviteter – Trave Gruppen",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8520-lystrup/folkehuset-lystrup/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10538,7 +10538,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Lystrup: Faste aktiviteter – Sang og Musik på tværs",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8520-lystrup/folkehuset-lystrup/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10617,7 +10617,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Skødstrup: Faste aktiviteter – Stavgang",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8541-skoedstrup/folkehuset-skoedstrup/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10696,7 +10696,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Vejlby: Faste aktiviteter – Vejlby Koret",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8240-risskov/folkehuset-vejlby/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10761,7 +10761,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Vejlby: Faste aktiviteter – Madlavningsfællesskab",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8240-risskov/folkehuset-vejlby/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10830,7 +10830,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Hasle: Faste aktiviteter – Syng sammen",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8210-aarhus-v/folkehuset-hasle/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10910,7 +10910,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Hasle: Faste aktiviteter – Spisegruppe",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8210-aarhus-v/folkehuset-hasle/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -10989,7 +10989,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Gellerup: Faste aktiviteter – Madskole (vi lærer fra hinanden)",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8220-brabrand/folkehuset-gellerup/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -11068,7 +11068,7 @@
         "publisher": "Folkehusene i Aarhus (Aarhus Kommune)",
         "title": "Folkehuset Åbyhøj: Faste aktiviteter – Skak",
         "url": "https://folkehuse.aarhus.dk/find-dit-folkehus/8230-aabyhoej/folkehuset-aabyhoej/aktiviteter-og-arrangementer/faste-aktiviteter",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -11521,7 +11521,7 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T13:30:00+01:00",
+          "start": "2027-01-07T13:30:00+01:00",
           "end": null,
           "isDateShifted": true,
           "displayNote": {
@@ -11588,7 +11588,7 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T19:30:00+01:00",
+          "start": "2027-01-07T19:30:00+01:00",
           "end": null,
           "isDateShifted": true,
           "displayNote": {
@@ -12276,9 +12276,67 @@
       },
       "showcaseOccurrences": [
         {
-          "start": "2026-12-31T10:00:00+01:00",
-          "end": "2026-12-31T17:00:00+01:00",
-          "isDateShifted": false
+          "start": "2027-01-01T10:00:00+01:00",
+          "end": "2027-01-01T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-02T10:00:00+01:00",
+          "end": "2027-01-02T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-03T10:00:00+01:00",
+          "end": "2027-01-03T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-04T10:00:00+01:00",
+          "end": "2027-01-04T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-05T10:00:00+01:00",
+          "end": "2027-01-05T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-06T10:00:00+01:00",
+          "end": "2027-01-06T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
+        },
+        {
+          "start": "2027-01-07T10:00:00+01:00",
+          "end": "2027-01-07T17:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: Jul i Den Gamle By havde åbent hver dag fra 14. november til 31. december 2026 kl. 10-17 og er flyttet til ugen omkring i dag. Det er ikke et reelt arrangement på denne dato.",
+            "en": "Demo date: Christmas at Den Gamle By was open every day from 14 November to 31 December 2026, 10:00-17:00, and is moved into the week around today. This is not a real event on this date."
+          }
         }
       ],
       "location": {
@@ -12306,7 +12364,7 @@
         "publisher": "Den Gamle By",
         "title": "Jul i Den Gamle By",
         "url": "https://www.dengamleby.dk/planlaeg-besog/program/jul-i-den-gamle-by/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12339,144 +12397,67 @@
       },
       "showcaseOccurrences": [
         {
+          "start": "2027-01-01T10:00:00+01:00",
+          "end": "2027-01-01T20:00:00+01:00",
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
+        },
+        {
           "start": "2027-01-02T10:00:00+01:00",
           "end": "2027-01-02T20:00:00+01:00",
-          "isDateShifted": false
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
         },
         {
           "start": "2027-01-03T10:00:00+01:00",
           "end": "2027-01-03T20:00:00+01:00",
-          "isDateShifted": false
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
         },
         {
           "start": "2027-01-04T10:00:00+01:00",
           "end": "2027-01-04T20:00:00+01:00",
-          "isDateShifted": false
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
         },
         {
           "start": "2027-01-05T10:00:00+01:00",
           "end": "2027-01-05T20:00:00+01:00",
-          "isDateShifted": false
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
         },
         {
           "start": "2027-01-06T10:00:00+01:00",
           "end": "2027-01-06T20:00:00+01:00",
-          "isDateShifted": false
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
         },
         {
           "start": "2027-01-07T10:00:00+01:00",
           "end": "2027-01-07T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-08T10:00:00+01:00",
-          "end": "2027-01-08T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-09T10:00:00+01:00",
-          "end": "2027-01-09T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-10T10:00:00+01:00",
-          "end": "2027-01-10T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-11T10:00:00+01:00",
-          "end": "2027-01-11T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-12T10:00:00+01:00",
-          "end": "2027-01-12T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-13T10:00:00+01:00",
-          "end": "2027-01-13T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-14T10:00:00+01:00",
-          "end": "2027-01-14T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-15T10:00:00+01:00",
-          "end": "2027-01-15T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-16T10:00:00+01:00",
-          "end": "2027-01-16T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-17T10:00:00+01:00",
-          "end": "2027-01-17T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-18T10:00:00+01:00",
-          "end": "2027-01-18T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-19T10:00:00+01:00",
-          "end": "2027-01-19T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-20T10:00:00+01:00",
-          "end": "2027-01-20T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-21T10:00:00+01:00",
-          "end": "2027-01-21T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-22T10:00:00+01:00",
-          "end": "2027-01-22T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-23T10:00:00+01:00",
-          "end": "2027-01-23T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-24T10:00:00+01:00",
-          "end": "2027-01-24T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-25T10:00:00+01:00",
-          "end": "2027-01-25T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-26T10:00:00+01:00",
-          "end": "2027-01-26T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-27T10:00:00+01:00",
-          "end": "2027-01-27T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-28T10:00:00+01:00",
-          "end": "2027-01-28T20:00:00+01:00",
-          "isDateShifted": false
-        },
-        {
-          "start": "2027-01-29T10:00:00+01:00",
-          "end": "2027-01-29T20:00:00+01:00",
-          "isDateShifted": false
+          "isDateShifted": true,
+          "displayNote": {
+            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
+            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
+          }
         }
       ],
       "location": {
@@ -12506,7 +12487,7 @@
         "publisher": "Aarhus Kommune",
         "title": "Skøjteudlejningens åbningstider",
         "url": "https://vigirbyenpuls.dk/skoejtehal-og-skoejtebane/skoejtebanen-i-thorkild-simonsens-park/skoejteudlejningens-aabningstider",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12573,7 +12554,7 @@
         "publisher": "Tivoli Friheden",
         "title": "Sankt Hans",
         "url": "https://friheden.dk/arrangementer/parken/sankt-hans",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12643,7 +12624,7 @@
         "publisher": "Valhalla Gruppe (Spejderne i Brabrand)",
         "title": "Sankt Hans",
         "url": "https://www.valhallagruppe.dk/sankt-hans",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12712,7 +12693,7 @@
         "publisher": "VisitAarhus",
         "title": "Sankt Hans i Aarhus",
         "url": "https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/sankt-hans-i-aarhus-gdk909505",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12784,7 +12765,7 @@
         "publisher": "VisitAarhus",
         "title": "Sankt Hans i Aarhus",
         "url": "https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/sankt-hans-i-aarhus-gdk909505",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12853,7 +12834,7 @@
         "publisher": "VisitAarhus",
         "title": "Sankt Hans i Aarhus",
         "url": "https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/sankt-hans-i-aarhus-gdk909505",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12922,7 +12903,7 @@
         "publisher": "VisitAarhus",
         "title": "Sankt Hans i Aarhus",
         "url": "https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/sankt-hans-i-aarhus-gdk909505",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -12991,7 +12972,7 @@
         "publisher": "VisitAarhus",
         "title": "Sankt Hans i Aarhus",
         "url": "https://www.visitaarhus.dk/aarhusregionen/planlaeg-ferien/sankt-hans-i-aarhus-gdk909505",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13088,7 +13069,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Nørklecafé",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/kreativitet/norklecafe/2027-01-06",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13153,7 +13134,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Vandring under stjernerne",
         "url": "https://www.aakb.dk/beder-malling-bibliotek/arrangementer/baeredygtighed-og-natur/vandring-ud-i-universet-0",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13221,7 +13202,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Robotten Ibber - Katrine Bille",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/robotten-ibber-katrine-bille",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13288,7 +13269,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Fortællingens dag på Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fortaellingens-dag-pa-dokk1-1",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13356,7 +13337,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Fra skærm til mere nærvær i familien",
         "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/kreativitet/fra-skaerm-til-mere-naervaer-i-familien",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13421,7 +13402,7 @@
         "publisher": "VoxHall",
         "title": "Hvalfugl",
         "url": "https://voxhall.dk/koncerter/hvalfugl-2/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13482,7 +13463,7 @@
         "publisher": "VoxHall",
         "title": "Beth Orton",
         "url": "https://voxhall.dk/koncerter/beth-orton/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13543,7 +13524,7 @@
         "publisher": "VoxHall",
         "title": "The Mary Wallopers",
         "url": "https://voxhall.dk/koncerter/the-mary-wallopers/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13606,7 +13587,7 @@
         "publisher": "Teaterhuset Filuren",
         "title": "Pyjamasvenner",
         "url": "https://filuren.dk/forestillinger/pyjamasvenner/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13672,7 +13653,7 @@
         "publisher": "Teaterhuset Filuren",
         "title": "Stedsans",
         "url": "https://filuren.dk/forestillinger/stedsans/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13739,7 +13720,7 @@
         "publisher": "Teaterhuset Filuren",
         "title": "Familiedans",
         "url": "https://filuren.dk/forestillinger/familiedans/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -13926,6 +13907,16 @@
           "start": "2027-01-29T13:15:00+01:00",
           "end": "2027-01-29T14:15:00+01:00",
           "isDateShifted": false
+        },
+        {
+          "start": "2027-01-30T11:30:00+01:00",
+          "end": "2027-01-30T12:30:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-30T13:15:00+01:00",
+          "end": "2027-01-30T14:15:00+01:00",
+          "isDateShifted": false
         }
       ],
       "location": {
@@ -13959,7 +13950,7 @@
         "publisher": "Moesgaard Museum",
         "title": "Maya",
         "url": "https://moesgaardmuseum.dk/besoeg-os/kalender/guidet-tur-maya",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14022,7 +14013,7 @@
         "publisher": "Moesgaard Museum",
         "title": "Gratis rejseforedrag: Mexico i mayaernes fodspor",
         "url": "https://moesgaardmuseum.dk/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14099,7 +14090,7 @@
         "publisher": "Aarhus Teater",
         "title": "Rundvisning på teatret",
         "url": "https://www.aarhusteater.dk/det-sker/forestillinger/aktuelt/rundvisning-paa-teatret",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14174,7 +14165,7 @@
         "publisher": "Train",
         "title": "David Bowie 80 – En hyldestkoncert",
         "url": "https://train.dk/kalender/davidbowie80-2026",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14236,7 +14227,7 @@
         "publisher": "Train",
         "title": "Rigmor",
         "url": "https://train.dk/kalender/rigmor-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14297,7 +14288,7 @@
         "publisher": "Radar",
         "title": "Nikolaj Hess “Impressions of Alice Coltrane”",
         "url": "https://radarlive.dk/kalender/2027/january/nikolaj-hess-impressions-of-alice-coltrane-skt-lukas-kirke/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14359,7 +14350,7 @@
         "publisher": "Radar",
         "title": "AUT: 60 Year Anniversary Celebration",
         "url": "https://radarlive.dk/kalender/2027/february/aut-60-year-anniversary-celebration/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14449,7 +14440,7 @@
         "publisher": "Bora Bora",
         "title": "Whiteout",
         "url": "https://bora-bora.dk/forestillinger/whiteout/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14520,7 +14511,7 @@
         "publisher": "Bora Bora",
         "title": "Hvad Nu Hvis…",
         "url": "https://bora-bora.dk/forestillinger/dta-hvad-nu-hvis/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14581,7 +14572,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Fællessang på Folkestedet",
         "url": "https://folkestedet.aarhus.dk/kalender/januar-faellessang-paa-folkestedet",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14650,7 +14641,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Vinter Disco",
         "url": "https://folkestedet.aarhus.dk/kalender/62-vinter-disco",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14717,7 +14708,7 @@
         "publisher": "International Community Aarhus (Aarhus Kommune)",
         "title": "Newcomers' Info Evening",
         "url": "https://international.aarhus.dk/events/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "en",
@@ -14800,7 +14791,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Fully booked! English Book Clubs at Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fully-booked-english-book-clubs-dokk1/2027-01-11",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14867,7 +14858,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Strikkecafé på Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/strikkecafe-pa-dokk1/2027-01-02",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14932,7 +14923,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Søndagsfilm",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-01-03",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -14997,7 +14988,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Bogklubben Kort Er Godt",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15077,7 +15068,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "KREAværksted: Mit nye år",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-05",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15145,7 +15136,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "The Fantasy Fellowship: Chapter 2",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-01-05",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15226,7 +15217,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Mahjongklubben på Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15293,7 +15284,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Fælles om trivsel",
         "url": "https://www.aakb.dk/solbjerg-bibliotek/arrangementer/viden-og-demokrati/faelles-om-trivsel-foraeldre-til-born-og-unge-i",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15361,7 +15352,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Dokk1 læser livet højt",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-17",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15391,10 +15382,6 @@
       "sourceSchedule": {
         "type": "multiple",
         "occurrences": [
-          {
-            "start": "2026-12-28T10:00:00+01:00",
-            "end": "2026-12-28T12:00:00+01:00"
-          },
           {
             "start": "2027-01-04T10:00:00+01:00",
             "end": "2027-01-04T12:00:00+01:00"
@@ -15464,7 +15451,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Digital Café",
         "url": "https://www.aakb.dk/hojbjerg-bibliotek/arrangementer/hjaelp-og-vejledning/digital-cafe/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15668,7 +15655,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Lektiehjælp",
         "url": "https://www.aakb.dk/gellerup-bibliotek/arrangementer/lektiehjaelp/2027-01-04",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15764,7 +15751,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Papirværkstedet",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-01-06",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15863,7 +15850,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Åbys IT-café",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/hjaelp-og-vejledning/abys-it-cafe/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -15959,7 +15946,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Studiecafé for 7.-9. klasse",
         "url": "https://www.aakb.dk/trige-kombi-bibliotek/arrangementer/skole/studiecafe-7-9-klasse/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16055,7 +16042,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Digital Leg for Børn og Familier",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16145,7 +16132,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Matematikcafe",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-14",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16241,7 +16228,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Lektiecafé for børn og unge",
         "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/born/lektiecafe-born-og-unge-39",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16337,7 +16324,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Lektiecafé",
         "url": "https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/hjaelp-og-vejledning/lektiecafe/2027-01-06",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16418,7 +16405,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Strik-In",
         "url": "https://www.aakb.dk/tranbjerg-bibliotek/arrangementer/kreativitet/strik/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16486,7 +16473,7 @@
         "publisher": "Godsbanen",
         "title": "Find roen og dit kreative flow: Suminagashi Workshop",
         "url": "https://godsbanen.dk/kalender/find-roen-og-dit-kreative-flow-suminagashi-workshop-3/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16564,7 +16551,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Byttebørs på Folkestedet",
         "url": "https://folkestedet.aarhus.dk/kalender",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16640,7 +16627,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Netværkscafé+",
         "url": "https://folkestedet.aarhus.dk/kalender",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16703,7 +16690,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "DR Big Bands nytårskoncert",
         "url": "https://www.musikhuset.dk/kalender/dr-big-bands-nytarskoncert",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16810,7 +16797,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Nytårsgalla",
         "url": "https://www.musikhuset.dk/kalender/nytarsgalla",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -16908,7 +16895,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Rasmus Wallbridge",
         "url": "https://www.musikhuset.dk/kalender/rasmus-wallbridge",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17087,7 +17074,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Olivia og skyggedansernes hemmelighed",
         "url": "https://www.musikhuset.dk/kalender/olivia-og-skyggedansernes-hemmelighed",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17150,7 +17137,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Peter Sommer",
         "url": "https://www.musikhuset.dk/kalender/peter-sommer",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17218,7 +17205,7 @@
         "publisher": "Train",
         "title": "Unmuted Showcase",
         "url": "https://train.dk/kalender/unmuted-showcase-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17287,7 +17274,7 @@
         "publisher": "Train",
         "title": "Wesmo",
         "url": "https://train.dk/kalender/wesmo-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17350,7 +17337,7 @@
         "publisher": "VoxHall",
         "title": "Iceage",
         "url": "https://voxhall.dk/koncerter/iceage-2/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17411,7 +17398,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Værdibørsen - for førtidspensionister og fleksjobbere",
         "url": "https://folkestedet.aarhus.dk/kalender",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17499,7 +17486,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Livmoder",
         "url": "https://www.aakb.dk/gellerup-bibliotek/arrangementer/livmoder",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17564,7 +17551,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Lavt stofskifte – få viden, værktøjer og håb",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/lavt-stofskifte-fa-viden-vaerktojer-og-hab-1",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17645,7 +17632,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "KREAværksted: Byg dit eget spil",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-12",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17715,7 +17702,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "DRs Romanklub - Åby - Udsolgt",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/drs-romanklub-aby-udsolgt-1",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17785,7 +17772,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "UDSOLGT - DR Romanklub på Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/udsolgt-dr-romanklub-pa-dokk1/2027-01-14",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17854,7 +17841,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "English Poetry Club",
         "url": "https://www.aakb.dk/gellerup-bibliotek/arrangementer/litteratur/english-poetry-club/2027-01-14",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "en",
@@ -17923,7 +17910,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Udsolgt: Grønne greb: Kålhydrater med Anette Sams",
         "url": "https://www.aakb.dk/hasle-bibliotek/arrangementer/viden-og-demokrati/ny-dato-gronne-greb-kalhydrater-med-anette-sams",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -17992,7 +17979,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Fællessang om formiddagen på Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/faellessang-om-formiddagen-pa-dokk1/2027-01-12",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18061,7 +18048,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Spørgehjørne for slægtsforskere",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-01-12",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18127,7 +18114,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Studiestøtte til studerende",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-01-13",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18192,7 +18179,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Læs og snak - Åben læsekreds",
         "url": "https://www.aakb.dk/harlev-bibliotek/arrangementer/litteratur/laes-og-snak-aben-laesekreds/2027-01-13",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18258,7 +18245,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Tonicas nytårskoncert - med Andrea Pellegrini",
         "url": "https://www.musikhuset.dk/kalender/tonicas-nytarskoncert",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18383,7 +18370,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Ringen - Familieopera",
         "url": "https://www.musikhuset.dk/kalender/ringen",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18448,7 +18435,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "SUND mandag - Yoga",
         "url": "https://folkestedet.aarhus.dk/kalender",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18510,7 +18497,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Temaeftermiddag for kvinder med fokus på det levede liv - inkl. fællesspisning",
         "url": "https://folkestedet.aarhus.dk/kalender",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18575,7 +18562,7 @@
         "publisher": "Beder-Malling-Ajstrup Fællesråd (bma.dk)",
         "title": "Repair Café i Folkehuset",
         "url": "https://bma.dk/kalenderen/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18644,7 +18631,7 @@
         "publisher": "Train",
         "title": "Then Comes Silence × Agent Side Grinder",
         "url": "https://train.dk/kalender/thencomessilence-agentsidegrinder-2026",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18708,7 +18695,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Carsten Eskelund – Mod Menneske!",
         "url": "https://www.musikhuset.dk/kalender/carsten-eskelund",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18772,7 +18759,7 @@
         "publisher": "VoxHall",
         "title": "FABRÄK",
         "url": "https://voxhall.dk/koncerter/fabrak_27/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18835,7 +18822,7 @@
         "publisher": "Kunsthal Aarhus",
         "title": "Udstillingsåbning: Cosmic Imbalance",
         "url": "https://kunsthal.dk/pages/event/udstillingsabning-cosmic-imbalance",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18905,7 +18892,7 @@
         "publisher": "LiteratureXchange",
         "title": "LitX Reading Club: Januar",
         "url": "https://www.litx.dk/index.php/program/1731-litx-reading-club-januar",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -18970,7 +18957,7 @@
         "publisher": "Folkeuniversitetet Aarhus",
         "title": "Vinterfolkeuniversitet: Tag en tænkepause – med filosofien",
         "url": "https://fuau.dk/aarhus/program/religion-og-filosofi/vinterfolkeuniversitet-tag-en-taenkepause-med-filosofien-2711-154",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19034,7 +19021,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Niels Lan Doky",
         "url": "https://www.musikhuset.dk/kalender/niels-lan-doky",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19103,7 +19090,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "TEGN OG LYT MED PROJEKTORMAPPING",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/tegn-og-lyt-med-projektormapping",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19170,7 +19157,7 @@
         "publisher": "Kunsthal Aarhus",
         "title": "Hent en gratis måtte fra udstillingen",
         "url": "https://kunsthal.dk/pages/event/hent-en-gratis-matte-fra-udstillingen",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19198,26 +19185,6 @@
       "sourceSchedule": {
         "type": "multiple",
         "occurrences": [
-          {
-            "start": "2026-12-26T09:00:00+01:00",
-            "end": "2026-12-26T16:00:00+01:00"
-          },
-          {
-            "start": "2026-12-27T09:00:00+01:00",
-            "end": "2026-12-27T16:00:00+01:00"
-          },
-          {
-            "start": "2026-12-28T09:00:00+01:00",
-            "end": "2026-12-28T16:00:00+01:00"
-          },
-          {
-            "start": "2026-12-29T09:00:00+01:00",
-            "end": "2026-12-29T16:00:00+01:00"
-          },
-          {
-            "start": "2026-12-30T09:00:00+01:00",
-            "end": "2026-12-30T16:00:00+01:00"
-          },
           {
             "start": "2027-01-02T09:00:00+01:00",
             "end": "2027-01-02T16:00:00+01:00"
@@ -19273,7 +19240,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Ferie i farver for børn",
         "url": "https://www.aros.dk/kalender/ferie-i-farver-for-boern-19122026/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19345,7 +19312,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Børnetime: Natur i kunst",
         "url": "https://www.aros.dk/kalender/boernetime-kunst-for-boern-natur-i-kunst-9-jan-2027/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19430,7 +19397,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Søndagsrundvisning - Frihedens Fald",
         "url": "https://www.aros.dk/kalender/soendagsrundvisning-frihedens-fald-03012027/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19511,7 +19478,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Aftenrundvisning - Frihedens Fald",
         "url": "https://www.aros.dk/kalender/aftenrundvisning-frihedens-fald-13012027/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19579,7 +19546,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Søndagsrundvisning: ARoS samling - nyophængning Niv. 8",
         "url": "https://www.aros.dk/kalender/soendagsrundvisning-aros-samling-nyophaengning-niv-8-10012027/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19670,7 +19637,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Morgenyoga i As Seen Below",
         "url": "https://www.aros.dk/kalender/morgenyoga-i-as-seen-below-120127/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19752,7 +19719,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Mindfulness ved Tusmørke",
         "url": "https://www.aros.dk/kalender/mindfulness-ved-tusmoerke-13012027/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19835,7 +19802,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Livet Er En Drøm - meditationskoncert (den kl. 12)",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/livet-er-en-drom-meditationskoncert-den-kl-12",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -19938,7 +19905,7 @@
         "publisher": "KØN – Gender Museum Denmark",
         "title": "KØN Folkekøkken",
         "url": "https://konmuseum.dk/kalender/kon-folkekokken-10/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20003,7 +19970,7 @@
         "publisher": "Folkestedet",
         "title": "Mærk kroppen",
         "url": "https://folkestedet.aarhus.dk/kalender/13-jan-maerk-kroppen",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20071,7 +20038,7 @@
         "publisher": "Folkestedet",
         "title": "Nytårsro i krop og sind - Gratis Fascial Flow med Helene",
         "url": "https://folkestedet.aarhus.dk/kalender/6-jan-fascial-flow",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20140,7 +20107,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Syng! Syng! Syng!",
         "url": "https://www.musikhuset.dk/kalender/syng-syng-syng",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20210,7 +20177,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Clement Kjersgaard – Hvad venter os i 2027?",
         "url": "https://www.musikhuset.dk/kalender/clement-kjersgaard",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20275,7 +20242,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "SUND mandag - Træning og leg i naturen",
         "url": "https://folkestedet.aarhus.dk/kalender/18-jan-sund-mandag-traening-og-leg-i-naturen",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20344,7 +20311,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Pigeliv",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/pigeliv",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20417,7 +20384,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Årets bøger på Risskov Bibliotek",
         "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/arets-boger-pa-risskov-bibliotek-0",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20508,7 +20475,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Livmoder",
         "url": "https://www.aakb.dk/hasle-bibliotek/arrangementer/livmoder",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20665,7 +20632,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "SKÆBNEN af Christian Lollike - En VR teateroplevelse",
         "url": "https://www.aros.dk/kalender/skaebnen-af-christian-lollike-en-vr-teateroplevelse-1901/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20743,7 +20710,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "KREAværksted: Magiske tryllestave",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-19",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20815,7 +20782,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Vibe Coding: Skab digitale projekter med AI",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/vibe-coding-skab-digitale-projekter-med-ai",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20887,7 +20854,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Kvindecafé: Endometriose",
         "url": "https://www.aakb.dk/viby-bibliotek/arrangementer/viden-og-demokrati/kvindecafe-endometriose",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -20956,7 +20923,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Poesiens kræfter #1: Bjørn Rasmussen, Ingrid Nymo og Jens Kæmpe",
         "url": "https://www.aakb.dk/viby-bibliotek/arrangementer/litteratur/poesiens-kraefter-1-bjorn-rasmussen-ingrid-nymo-og-jens",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21029,7 +20996,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Årets bøger på Hasle Bibliotek",
         "url": "https://www.aakb.dk/hasle-bibliotek/arrangementer/litteratur/arets-boger-pa-hasle-bibliotek-0",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21102,7 +21069,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Repair Café Åbyhøj",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/baeredygtighed-og-natur/repair-cafe-abyhoj/2027-01-07",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21198,7 +21165,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Åbent Lab",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-lab/2027-01-13",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21284,7 +21251,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Åbent syværksted",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-20",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21355,7 +21322,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Vi skriver sammen: Haikuklubben",
         "url": "https://www.aakb.dk/viby-bibliotek/arrangementer/kreativitet/vi-skriver-sammen-haikuklubben",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21429,7 +21396,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-hvem-skaerer-flaeskestegen-ud-0",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21503,7 +21470,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Vi frygter krig – men kan vi forestille os fred?",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/vi-frygter-krig-men-kan-vi-forestille-os-fred",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21573,7 +21540,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Årets bøger på Viby Bibliotek",
         "url": "https://www.aakb.dk/viby-bibliotek/arrangementer/litteratur/arets-boger-pa-viby-bibliotek-0",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21640,7 +21607,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Lars Thiesgaard: Manden med de 1000 stemmer 3",
         "url": "https://www.musikhuset.dk/kalender/lars-thiesgaard",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21709,7 +21676,7 @@
         "publisher": "Godsbanen",
         "title": "Tora Balslev & DAILY Fiction: FORGRENING",
         "url": "https://godsbanen.dk/kalender/forgrening/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21777,7 +21744,7 @@
         "publisher": "Moesgaard Museum",
         "title": "Hverdagshistorier fra Grønland, Island og Færøerne",
         "url": "https://moesgaardmuseum.dk/besoeg-os/kalender/hverdagshistorier-fra-groenland-island-og-faeroeerne",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21847,7 +21814,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Tirsdags-ORDbanko",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/tirsdags-ordbanko/2027-01-19",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21923,7 +21890,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Film for de yngste",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/dagtilbud/film-de-yngste-53",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -21999,7 +21966,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Klassiker læseklubben",
         "url": "https://www.aakb.dk/lystrup-bibliotek/arrangementer/litteratur/klassiker-laeseklubben",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22067,7 +22034,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Workshop i craft-psykologi",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/kreativitet/workshop-i-craft-psykologi",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22139,7 +22106,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Årets bøger på Dokk1",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/arets-boger-pa-dokk1",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22207,7 +22174,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Supernerven – forbindelsen mellem din hjerne og tarm",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/supernerven-forbindelsen-mellem-din-hjerne-og",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22291,7 +22258,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "De fire årstider",
         "url": "https://www.musikhuset.dk/kalender/de-fire-arstider",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22356,7 +22323,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Knud Romer & Mikael K",
         "url": "https://www.musikhuset.dk/kalender/knud-romer-mikael-k",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22420,7 +22387,7 @@
         "publisher": "Train",
         "title": "Mattias Kolstrup",
         "url": "https://train.dk/kalender/mattias-kolstrup-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22489,7 +22456,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "Forår i november - En aften om det gode seniorliv",
         "url": "https://folkestedet.aarhus.dk/kalender/foraar-i-november-en-aften-om-det-gode-seniorliv",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22562,7 +22529,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Dig & din baby - Leg og peg",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-leg-og-peg/2027-01-22",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22650,7 +22617,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "MAGT – MAGT FOR ENHVER PRIS",
         "url": "https://www.musikhuset.dk/kalender/magt",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22715,7 +22682,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Trines mor",
         "url": "https://www.musikhuset.dk/kalender/trines-mor",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22779,7 +22746,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Tigeroak",
         "url": "https://www.musikhuset.dk/kalender/tigeroak",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22844,7 +22811,7 @@
         "publisher": "Train",
         "title": "Lifesick × Purified In Blood × Real Impact × Violence × SKIRT.",
         "url": "https://train.dk/kalender/lifefest-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22909,7 +22876,7 @@
         "publisher": "Train",
         "title": "Laura Vejlby",
         "url": "https://train.dk/kalender/laura-vejlby-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -22973,7 +22940,7 @@
         "publisher": "VoxHall",
         "title": "Roben & Knud",
         "url": "https://voxhall.dk/koncerter/roben-knud/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23024,6 +22991,11 @@
           "start": "2027-01-22T15:00:00+01:00",
           "end": "2027-01-22T18:00:00+01:00",
           "isDateShifted": false
+        },
+        {
+          "start": "2027-01-30T13:00:00+01:00",
+          "end": "2027-01-30T16:00:00+01:00",
+          "isDateShifted": false
         }
       ],
       "location": {
@@ -23057,7 +23029,7 @@
         "publisher": "KØN – Gender Museum Denmark",
         "title": "Lav din egen studenterhue",
         "url": "https://konmuseum.dk/kalender/lav-din-egen-studenterhue/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23125,7 +23097,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Syng i den blå",
         "url": "https://www.musikhuset.dk/kalender/syng-i-den-blaa",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23191,7 +23163,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Familieteater",
         "url": "https://www.musikhuset.dk/kalender/familieteater",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23263,7 +23235,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Marmen Quartet og Mathias Kjøller",
         "url": "https://www.musikhuset.dk/kalender/marmen-quartet-og-mathias-kjoller",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23328,7 +23300,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Torben Chris",
         "url": "https://www.musikhuset.dk/kalender/torben-chris",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23392,7 +23364,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Bo Evers",
         "url": "https://www.musikhuset.dk/kalender/bo-evers",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23457,7 +23429,7 @@
         "publisher": "Train",
         "title": "Oilly Wallace",
         "url": "https://train.dk/kalender/oilly-wallace-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23521,7 +23493,7 @@
         "publisher": "Train",
         "title": "Juno × Standart",
         "url": "https://train.dk/kalender/juno-standart-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23603,7 +23575,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Eventyrlige fortællinger for børn",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/eventyrlige-fortaellinger-born-19",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23672,7 +23644,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Oplev Vigga Bro – en magisk fortæller",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/oplev-vigga-bro-en-magisk-fortaeller",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23740,7 +23712,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Kammerkoncert: Fløjte- og strygekvartet",
         "url": "https://www.musikhuset.dk/kalender/kammerkoncert-flojte-og-strygekvartet",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23833,7 +23805,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Tina Dickow",
         "url": "https://www.musikhuset.dk/kalender/tina-dickow",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23901,7 +23873,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Søndagsrundvisning - The Populace",
         "url": "https://www.aros.dk/kalender/soendagsrundvisning-the-populace-24012027/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -23965,7 +23937,7 @@
         "publisher": "Beder-Malling-Ajstrup Fællesråd (bma.dk)",
         "title": "Nytårskoncert",
         "url": "https://bma.dk/kalenderen/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24034,7 +24006,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Steffen Kretz - I orkanens øje",
         "url": "https://www.musikhuset.dk/kalender/steffen-kretz",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24099,7 +24071,7 @@
         "publisher": "Godsbanen",
         "title": "Foredrag: The Beatles – bandet, der erobrede verden",
         "url": "https://godsbanen.dk/kalender/foredrag-the-beatles-bandet-der-erobrede-verden/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24161,7 +24133,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "SUND mandag - Træning af fødder",
         "url": "https://folkestedet.aarhus.dk/kalender/25-jan-sund-mandag-traening-af-foedder",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24230,7 +24202,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Årets bøger på Åby Bibliotek",
         "url": "https://www.aakb.dk/aby-bibliotek/arrangementer/litteratur/arets-boger-pa-aby-bibliotek",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24312,7 +24284,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "KREAværksted: Fastelavn",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-26",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24382,7 +24354,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Guidet Fælleslæsning på Risskov Bibliotek",
         "url": "https://www.aakb.dk/risskov-bibliotek/arrangementer/litteratur/guidet-faelleslaesning-pa-risskov-bibliotek/2027-01-26",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24450,7 +24422,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Kunstnerisk frihed? En samtale mellem Christian Lollike og Rebecca Matthews",
         "url": "https://www.aros.dk/kalender/kunstnerisk-frihed-en-samtale-mellem-christian-lollike-og-rebecca-matthews-2601202/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24512,7 +24484,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "ARoS After Hours → Julien Creuzet",
         "url": "https://www.aros.dk/kalender/fernisering-julien-creuzet/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24581,7 +24553,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "MANDdag - Rejseforedrag med Mads Grundahl",
         "url": "https://folkestedet.aarhus.dk/kalender/manddag-rejseforedrag-med-mads-grundahl",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24646,7 +24618,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Guide til den kvindelige cyklus med Laila Tórsheim",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/guide-til-den-kvindelige-cyklus-med-laila",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24719,7 +24691,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Liv mellem siderne",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/liv-mellem-siderne/2027-01-27",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24787,7 +24759,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Litteratur & linoleumstryk",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/litteratur-linoleumstryk",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24859,7 +24831,7 @@
         "publisher": "Godsbanen",
         "title": "Det frie felts festival: Wang Chong: Made in China 2.0",
         "url": "https://godsbanen.dk/kalender/made-in-china/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -24941,7 +24913,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Nul Stjerner – Det Store Rejseshow 2",
         "url": "https://www.musikhuset.dk/kalender/nul-stjerner",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25058,7 +25030,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Morgensang i Musikhuset",
         "url": "https://www.musikhuset.dk/kalender/morgensang-i-musikhuset",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25148,7 +25120,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Demensvenlig koncert",
         "url": "https://www.musikhuset.dk/kalender/demensvenlig-koncert",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25218,7 +25190,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Jean-Efflam Bavouzet - Debussys præludier og Claire de Lune",
         "url": "https://www.musikhuset.dk/kalender/jean-efflam-bavouzet",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25283,7 +25255,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Hemmeligheder LIVE - m. Ida-Sophia",
         "url": "https://www.musikhuset.dk/kalender/hemmeligheder-live",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25352,7 +25324,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Calby - med band",
         "url": "https://www.musikhuset.dk/kalender/calby",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25417,7 +25389,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "Ude for uden",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/ude-uden",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25485,7 +25457,7 @@
         "publisher": "Aarhus Bibliotekerne",
         "title": "S1:E1 Gases, Greenhouse gases in the Nordics",
         "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/s1e1-gases-greenhouse-gases-nordics",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "en",
@@ -25558,7 +25530,7 @@
         "publisher": "Musikhuset Aarhus",
         "title": "Sibelius 2 - Aarhus Symfoniorkester",
         "url": "https://www.musikhuset.dk/kalender/sibelius-2",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25626,7 +25598,7 @@
         "publisher": "ARoS Aarhus Kunstmuseum",
         "title": "Kunst på barsel",
         "url": "https://www.aros.dk/kalender/kunst-paa-barsel-2901-27/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25698,7 +25670,7 @@
         "publisher": "Folkestedet (Aarhus Kommune)",
         "title": "29.1 - The Fortunate",
         "url": "https://folkestedet.aarhus.dk/kalender/291-the-fortunate",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25767,7 +25739,7 @@
         "publisher": "Godsbanen",
         "title": "Det frie felts festival: Escarleth Romo Pozo: Yielding",
         "url": "https://godsbanen.dk/kalender/yielding/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25836,7 +25808,7 @@
         "publisher": "Godsbanen",
         "title": "Det frie felts festival: Olivia Rivière og Lisen Pousette: Spiritus",
         "url": "https://godsbanen.dk/kalender/spiritus/",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25901,7 +25873,7 @@
         "publisher": "Train",
         "title": "Alien Force × Animalyze",
         "url": "https://train.dk/kalender/alien-force-animalyze-2027",
-        "accessedOn": "2026-12-31"
+        "accessedOn": "2027-01-01"
       },
       "translation": {
         "originalLanguage": "da",
@@ -25910,7 +25882,348 @@
         "translatedOn": "2026-12-31",
         "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
       }
+    },
+    {
+      "id": "regular-godsbanen-habengut-loppemarked-jan",
+      "title": {
+        "da": "Habengut loppemarked på Godsbanen",
+        "en": "Habengut flea market at Godsbanen"
+      },
+      "description": {
+        "da": "To dages loppemarked i Rå Hal på Godsbanen med kvalitetslopper: retro-, industri- og vintageting, møbler, tøj, smykker, keramik og mange små sjove fund. Åbent lørdag og søndag kl. 10-16. Entré 20 kr., gratis for børn op til 12 år. Nærmeste indgang er Karen Wegeners Gade 2.",
+        "en": "A two-day flea market in Rå Hal at Godsbanen with quality second-hand finds: retro, industrial and vintage items, furniture, clothes, jewellery, ceramics and lots of small curiosities. Open Saturday and Sunday 10:00-16:00. Admission 20 DKK, free for children up to 12. The nearest entrance is Karen Wegeners Gade 2."
+      },
+      "kind": "regular",
+      "categories": [
+        "food"
+      ],
+      "sourceSchedule": {
+        "type": "multiple",
+        "occurrences": [
+          {
+            "start": "2027-01-30T10:00:00+01:00",
+            "end": "2027-01-30T16:00:00+01:00"
+          },
+          {
+            "start": "2027-01-31T10:00:00+01:00",
+            "end": "2027-01-31T16:00:00+01:00"
+          }
+        ],
+        "locationNote": "Rå Hal; nærmeste indgang Karen Wegeners Gade 2"
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-30T10:00:00+01:00",
+          "end": "2027-01-30T16:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-31T10:00:00+01:00",
+          "end": "2027-01-31T16:00:00+01:00",
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "Godsbanen",
+          "en": "Godsbanen"
+        },
+        "address": "Skovgaardsgade 3, 8000 Aarhus C",
+        "coordinates": {
+          "latitude": 56.153633,
+          "longitude": 10.194202
+        },
+        "coordinateSource": {
+          "provider": "OpenStreetMap Nominatim",
+          "reference": "relation/2388854",
+          "query": "Godsbanen Aarhus",
+          "retrievedAt": "2026-12-09",
+          "precision": "place",
+          "note": "Godsbanen culture centre; the market page names Karen Wegeners Gade 8 as a nearby entrance."
+        }
+      },
+      "organizer": "Habengut",
+      "price": {
+        "amount": 20,
+        "currency": "DKK",
+        "note": {
+          "da": "20 kr.; gratis for børn 0-12 år.",
+          "en": "20 DKK; free for children aged 0-12."
+        }
+      },
+      "source": {
+        "publisher": "Godsbanen",
+        "title": "HABENGUT LOPPEMARKED",
+        "url": "https://godsbanen.dk/kalender/habengut-loppemarked-4/",
+        "accessedOn": "2027-01-01"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2027-01-01",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
+    },
+    {
+      "id": "regular-train-thor-farlov",
+      "title": {
+        "da": "Thor Farlov på TRACK",
+        "en": "Thor Farlov at TRACK"
+      },
+      "description": {
+        "da": "Thor Farlov blander elektronisk pop, R&B og moderne disco og er kendt for albummet Fri fra 2024 og singler som Alt Det og Hej. Live er der fest, store omkvæd og fællessang. Koncerten er i Trains koncertsal TRACK på Kalkværksvej 13 i Sydhavnen. Dørene åbner kl. 19, koncerten starter kl. 20. Ståpladser. Billet 380 kr. inkl. gebyr.",
+        "en": "Thor Farlov mixes electronic pop, R&B and modern disco and is known for the 2024 album Fri and singles such as Alt Det and Hej. His shows bring party energy, big choruses and sing-alongs. The concert is in Train's hall TRACK at Kalkværksvej 13 in Sydhavnen. Doors at 19:00, music from 20:00. Standing only. Ticket 380 DKK including fee."
+      },
+      "kind": "regular",
+      "categories": [
+        "music"
+      ],
+      "sourceSchedule": {
+        "type": "one-off",
+        "start": "2027-01-30T20:00:00+01:00",
+        "end": null,
+        "note": "Doors 19:00, concert 20:00."
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-30T20:00:00+01:00",
+          "end": null,
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "TRACK (Train)",
+          "en": "TRACK (Train)"
+        },
+        "address": "Kalkværksvej 13, 8000 Aarhus C",
+        "coordinates": {
+          "latitude": 56.149355,
+          "longitude": 10.211238
+        },
+        "coordinateSource": {
+          "provider": "OpenStreetMap Nominatim",
+          "reference": "node/9771261019",
+          "query": "Kalkværksvej 13, 8000 Aarhus C",
+          "retrievedAt": "2026-12-11",
+          "precision": "address",
+          "note": "Train's new concert halls in Sydhavnen, as given on train.dk."
+        }
+      },
+      "organizer": "Train",
+      "price": {
+        "amount": 380,
+        "currency": "DKK"
+      },
+      "source": {
+        "publisher": "Train",
+        "title": "Thor Farlov",
+        "url": "https://train.dk/kalender/thor-farlov-2027",
+        "accessedOn": "2027-01-01"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2027-01-01",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
+    },
+    {
+      "id": "regular-train-patrick-walshe",
+      "title": {
+        "da": "Patrick Walshe på VinDanmark",
+        "en": "Patrick Walshe at VinDanmark"
+      },
+      "description": {
+        "da": "Den 23-årige Patrick Walshe fra Silkeborg begyndte med at synge i værkstedet og dele små videoer på TikTok. Nu skriver han ærlig pop med fængende melodier og et melankolsk strejf om kærlighed og livets op- og nedture. Koncerten er på VinDanmark, Kystpromenaden 2. Dørene åbner kl. 19, koncerten starter kl. 20. Billet 145 kr. inkl. gebyr.",
+        "en": "Patrick Walshe, 23, from Silkeborg started out singing in the workshop and sharing short videos on TikTok. Now he writes honest pop with catchy melodies and a melancholy edge about love and life's ups and downs. The concert is at VinDanmark, Kystpromenaden 2. Doors at 19:00, music from 20:00. Ticket 145 DKK including fee."
+      },
+      "kind": "regular",
+      "categories": [
+        "music"
+      ],
+      "sourceSchedule": {
+        "type": "one-off",
+        "start": "2027-01-30T20:00:00+01:00",
+        "end": null,
+        "note": "Doors 19:00, concert 20:00."
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-30T20:00:00+01:00",
+          "end": null,
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "VinDanmark",
+          "en": "VinDanmark"
+        },
+        "address": "Kystpromenaden 2, 8000 Aarhus C",
+        "coordinates": {
+          "latitude": 56.163204,
+          "longitude": 10.218896
+        },
+        "coordinateSource": {
+          "provider": "OpenStreetMap Nominatim",
+          "reference": "node/9216267617",
+          "query": "2 Kystpromenaden, 8000 Aarhus, Denmark",
+          "retrievedAt": "2026-12-24",
+          "precision": "address",
+          "note": "Venue address as given on train.dk. OSM has house numbers 2A and 2B (about 20 m apart) and no plain 2; the point is 2A."
+        }
+      },
+      "organizer": "Train",
+      "price": {
+        "amount": 145,
+        "currency": "DKK"
+      },
+      "source": {
+        "publisher": "Train",
+        "title": "Patrick Walshe",
+        "url": "https://train.dk/kalender/patrick-walshe-2027",
+        "accessedOn": "2027-01-01"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2027-01-01",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
+    },
+    {
+      "id": "regular-voxhall-undergang-malformed",
+      "title": {
+        "da": "Undergang og Malformed + Foetorem",
+        "en": "Undergang and Malformed + Foetorem"
+      },
+      "description": {
+        "da": "En aften med dødsmetal på VoxHall. Københavnske Undergang, aktive siden 2008 med fem album og turnéer i Europa, Nordamerika, Australien og Japan, spiller i VoxHall for første gang siden 2020. Finske Malformed har deres andet album, The Invocation, med, og den danske kvartet Foetorem åbner med tung death/doom. Dørene åbner kl. 18, koncerten starter kl. 20. Billet 220 kr.",
+        "en": "An evening of death metal at VoxHall. Copenhagen's Undergang, active since 2008 with five albums and tours of Europe, North America, Australia and Japan, play VoxHall for the first time since 2020. Finland's Malformed bring their second album, The Invocation, and the Danish quartet Foetorem opens with heavy death/doom. Doors at 18:00, music from 20:00. Ticket 220 DKK."
+      },
+      "kind": "regular",
+      "categories": [
+        "music"
+      ],
+      "sourceSchedule": {
+        "type": "one-off",
+        "start": "2027-01-30T20:00:00+01:00",
+        "end": null,
+        "note": "Doors 18:00, concert 20:00."
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-30T20:00:00+01:00",
+          "end": null,
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "VoxHall",
+          "en": "VoxHall"
+        },
+        "address": "Thorvaldsensgade, 8000 Aarhus C",
+        "coordinates": {
+          "latitude": 56.155795,
+          "longitude": 10.198829
+        },
+        "coordinateSource": {
+          "provider": "OpenStreetMap Nominatim",
+          "reference": "way/87686132",
+          "query": "VoxHall, Aarhus",
+          "retrievedAt": "2026-12-09",
+          "precision": "place"
+        }
+      },
+      "organizer": "VoxHall",
+      "price": {
+        "amount": 220,
+        "currency": "DKK"
+      },
+      "source": {
+        "publisher": "VoxHall",
+        "title": "Undergang & Malformed + Support Foetorem",
+        "url": "https://voxhall.dk/koncerter/undergang-malformed/",
+        "accessedOn": "2027-01-01"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2027-01-01",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
+    },
+    {
+      "id": "regular-radar-horned-almighty",
+      "title": {
+        "da": "Horned Almighty releasekoncert + Dread Witch og Svækling",
+        "en": "Horned Almighty album release + Dread Witch and Svækling"
+      },
+      "description": {
+        "da": "Det aarhusianske black metal-band Horned Almighty fejrer sit ottende album, Antipsalms, med en koncert på hjemmebane på Radar. Med sig har de doom metal-bandet Dreadwitch, dannet i Aarhus i 2023, og Svækling. En aften med black metal og mørk doom metal. Dørene åbner kl. 19, koncerten starter kl. 20. Billet 165 kr.",
+        "en": "The Aarhus black metal band Horned Almighty celebrates its eighth album, Antipsalms, with a home-town concert at Radar. With them are the doom metal band Dreadwitch, formed in Aarhus in 2023, and Svækling. An evening of black metal and dark doom metal. Doors at 19:00, music from 20:00. Ticket 165 DKK."
+      },
+      "kind": "regular",
+      "categories": [
+        "music"
+      ],
+      "sourceSchedule": {
+        "type": "one-off",
+        "start": "2027-01-30T20:00:00+01:00",
+        "end": null,
+        "note": "Doors 19:00, concert 20:00."
+      },
+      "showcaseOccurrences": [
+        {
+          "start": "2027-01-30T20:00:00+01:00",
+          "end": null,
+          "isDateShifted": false
+        }
+      ],
+      "location": {
+        "name": {
+          "da": "Radar",
+          "en": "Radar"
+        },
+        "address": "Skovgaardsgade 3, 8000 Aarhus C",
+        "coordinates": {
+          "latitude": 56.154048,
+          "longitude": 10.195083
+        },
+        "coordinateSource": {
+          "provider": "OpenStreetMap Nominatim",
+          "reference": "node/5664910950",
+          "query": "Skovgaardsgade 3, 8000 Aarhus",
+          "retrievedAt": "2026-12-09",
+          "precision": "address",
+          "note": "Radar is in the Godsbanen building at Skovgaardsgade 3."
+        }
+      },
+      "organizer": "Radar",
+      "price": {
+        "amount": 165,
+        "currency": "DKK"
+      },
+      "source": {
+        "publisher": "Radar",
+        "title": "Horned Almighty release + Dread Witch & Svækling",
+        "url": "https://radarlive.dk/kalender/2027/january/horned-almighty-plus-dreadwitch-plus-svaekling/",
+        "accessedOn": "2027-01-01"
+      },
+      "translation": {
+        "originalLanguage": "da",
+        "machineTranslated": "en",
+        "method": "machine",
+        "translatedOn": "2027-01-01",
+        "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
+      }
     }
   ],
-  "publishedAt": "2026-12-31T00:28:12.503Z"
+  "publishedAt": "2027-01-01T00:26:51.404Z"
 }
