@@ -9,7 +9,7 @@
     "startDate": "2027-01-02",
     "days": 30,
     "defaultDate": "2027-01-02",
-    "datePolicy": "Owner rule since 2026-12-11: the app's today is the phone's real date and it shows the 30 days from there. startDate/defaultDate name the period the last /update-event run prepared (2027-01-02 – 2027-01-31). Regular events, and special events while their layer is in season, carry their real dates (isDateShifted: false); sold-out or waiting-list dates stay, marked with ticketStatus. Out-of-season special events (since 2027-01-01 all four layers: Festuge, Jazz Festival, Sankt Hans and Christmas, whose period ended on 2026-12-31) keep their published dates in sourceSchedule and get demo dates on the same weekday and time in the first week of the run (Sankt Hans on the Wednesday) with isDateShifted: true and a displayNote naming the real date; the app moves each layer's demo dates so that its first demo date is the phone's today. Events whose real dates have passed are removed at the next run; occurrences after the period stay in the data."
+    "datePolicy": "Owner rule since 2026-12-11: the app's today is the phone's real date and it shows the 30 days from there. startDate/defaultDate name the period the last /update-event run prepared (2027-01-02 – 2027-01-31). Regular events, and special events while their layer is in season, carry their real dates (isDateShifted: false); sold-out or waiting-list dates stay, marked with ticketStatus. Out-of-season special events (since 2027-01-01 all four layers: Festuge, Jazz Festival, Sankt Hans and Christmas, whose period ended on 2026-12-31) keep their published dates in sourceSchedule and get demo dates on the same weekday and time in the first week of the run (Sankt Hans on the Wednesday) with isDateShifted: true and a displayNote naming the real date; the app moves each layer's demo dates so that its first demo date is the phone's today. The ice rink (xmas-skoejtebane) is a regular event with its real dates until 14 February 2027 (owner decision, 2 Jan 2027). Events whose real dates have passed are removed at the next run; occurrences after the period stay in the data."
   },
   "translationPolicy": "title, description, location.name and displayNote are { da, en }. translation.machineTranslated names the language that was machine-translated on translation.translatedOn; null means both languages come from the source.",
   "events": [
@@ -12395,79 +12395,236 @@
         "da": "Gratis udendørs skøjtebane ved Musikhuset. Tag egne skøjter med eller lej et par.",
         "en": "A free outdoor ice rink by Musikhuset. Bring your own skates or rent a pair."
       },
-      "kind": "special",
+      "kind": "regular",
       "categories": [
         "sport"
       ],
       "sourceSchedule": {
         "type": "date-range",
         "start": "2026-10-31",
-        "end": null,
-        "note": "Skate rental Mon-Sun 10-20; the rink itself is free to use. Opening on 31 October from Aarhus City, Jul i Aarhus 2026."
+        "end": "2027-02-14",
+        "note": "Skate rental is open 31 October 2026 - 14 February 2027, Monday-Sunday 10:00-20:00 (source page). The sub-page \"Skøjteudlejningens åbningstider\" adds the closed days 24-26 and 31 December and 1 January. The rink itself is free to use most of the day outside 07:00-10:00. Weather can change the hours."
       },
       "showcaseOccurrences": [
         {
           "start": "2027-01-02T10:00:00+01:00",
           "end": "2027-01-02T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
         },
         {
           "start": "2027-01-03T10:00:00+01:00",
           "end": "2027-01-03T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
         },
         {
           "start": "2027-01-04T10:00:00+01:00",
           "end": "2027-01-04T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
         },
         {
           "start": "2027-01-05T10:00:00+01:00",
           "end": "2027-01-05T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
         },
         {
           "start": "2027-01-06T10:00:00+01:00",
           "end": "2027-01-06T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
         },
         {
           "start": "2027-01-07T10:00:00+01:00",
           "end": "2027-01-07T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
         },
         {
           "start": "2027-01-08T10:00:00+01:00",
           "end": "2027-01-08T20:00:00+01:00",
-          "isDateShifted": true,
-          "displayNote": {
-            "da": "Demodato: juleperioden er slut, så skøjtebanen vises med demodatoer i ugen omkring i dag. Ifølge kilden har skøjteudlejningen åbent alle dage kl. 10-20 fra 31. oktober 2026 uden en oplyst slutdato; se kilden for de rigtige åbningsdage.",
-            "en": "Demo date: the Christmas season is over, so the ice rink is shown with demo dates in the week around today. By its source, skate rental is open every day 10:00-20:00 from 31 October 2026 with no closing date given; see the source for the real opening days."
-          }
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-09T10:00:00+01:00",
+          "end": "2027-01-09T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-10T10:00:00+01:00",
+          "end": "2027-01-10T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-11T10:00:00+01:00",
+          "end": "2027-01-11T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-12T10:00:00+01:00",
+          "end": "2027-01-12T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-13T10:00:00+01:00",
+          "end": "2027-01-13T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-14T10:00:00+01:00",
+          "end": "2027-01-14T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-15T10:00:00+01:00",
+          "end": "2027-01-15T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-16T10:00:00+01:00",
+          "end": "2027-01-16T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-17T10:00:00+01:00",
+          "end": "2027-01-17T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-18T10:00:00+01:00",
+          "end": "2027-01-18T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-19T10:00:00+01:00",
+          "end": "2027-01-19T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-20T10:00:00+01:00",
+          "end": "2027-01-20T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-21T10:00:00+01:00",
+          "end": "2027-01-21T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-22T10:00:00+01:00",
+          "end": "2027-01-22T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-23T10:00:00+01:00",
+          "end": "2027-01-23T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-24T10:00:00+01:00",
+          "end": "2027-01-24T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-25T10:00:00+01:00",
+          "end": "2027-01-25T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-26T10:00:00+01:00",
+          "end": "2027-01-26T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-27T10:00:00+01:00",
+          "end": "2027-01-27T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-28T10:00:00+01:00",
+          "end": "2027-01-28T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-29T10:00:00+01:00",
+          "end": "2027-01-29T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-30T10:00:00+01:00",
+          "end": "2027-01-30T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-01-31T10:00:00+01:00",
+          "end": "2027-01-31T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-01T10:00:00+01:00",
+          "end": "2027-02-01T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-02T10:00:00+01:00",
+          "end": "2027-02-02T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-03T10:00:00+01:00",
+          "end": "2027-02-03T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-04T10:00:00+01:00",
+          "end": "2027-02-04T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-05T10:00:00+01:00",
+          "end": "2027-02-05T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-06T10:00:00+01:00",
+          "end": "2027-02-06T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-07T10:00:00+01:00",
+          "end": "2027-02-07T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-08T10:00:00+01:00",
+          "end": "2027-02-08T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-09T10:00:00+01:00",
+          "end": "2027-02-09T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-10T10:00:00+01:00",
+          "end": "2027-02-10T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-11T10:00:00+01:00",
+          "end": "2027-02-11T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-12T10:00:00+01:00",
+          "end": "2027-02-12T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-13T10:00:00+01:00",
+          "end": "2027-02-13T20:00:00+01:00",
+          "isDateShifted": false
+        },
+        {
+          "start": "2027-02-14T10:00:00+01:00",
+          "end": "2027-02-14T20:00:00+01:00",
+          "isDateShifted": false
         }
       ],
       "location": {
@@ -12495,8 +12652,8 @@
       },
       "source": {
         "publisher": "Aarhus Kommune",
-        "title": "Skøjteudlejningens åbningstider",
-        "url": "https://vigirbyenpuls.dk/skoejtehal-og-skoejtebane/skoejtebanen-i-thorkild-simonsens-park/skoejteudlejningens-aabningstider",
+        "title": "Skøjtebanen i Thorkild Simonsens Park",
+        "url": "https://vigirbyenpuls.dk/skoejtehal-og-skoejtebane/skoejtebanen-i-thorkild-simonsens-park",
         "accessedOn": "2027-01-02"
       },
       "translation": {
@@ -12505,8 +12662,7 @@
         "method": "machine",
         "translatedOn": "2026-12-09",
         "note": "Descriptions written for HejBy from the source facts; the other language is our translation."
-      },
-      "layerId": "christmas-aarhus"
+      }
     },
     {
       "id": "sankthans-tivoli-friheden",
@@ -26379,5 +26535,5 @@
       }
     }
   ],
-  "publishedAt": "2027-01-02T00:20:21.483Z"
+  "publishedAt": "2027-01-02T16:03:46.460Z"
 }
